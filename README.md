@@ -1,4 +1,4 @@
-# AI Feedback Analyzer — Pipeline automatisé d'analyse d'avis clients
+# AI Feedback Analyzer - Pipeline automatisé d'analyse d'avis clients
 
 Pipeline local et modulaire permettant d'automatiser la **classification, la détection d'urgences et le résumé structuré** de retours clients grâce à un LLM local (**Ollama / Llama 3.2**), avec validation stricte de schéma (**Pydantic**), stockage **SQLite**, journal d'audit et tableau de bord décisionnel (**Streamlit**).
 
