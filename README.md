@@ -2,7 +2,7 @@
 
 Pipeline local et modulaire permettant d'automatiser la **classification, la détection d'urgences et le résumé structuré** de retours clients grâce à un LLM local (**Ollama / Llama 3.2**), avec validation stricte de schéma (**Pydantic**), stockage **SQLite**, journal d'audit et tableau de bord décisionnel (**Streamlit**).
 
-> *(Ajoutez ici une capture d'écran : `![Dashboard](docs/dashboard_preview.png)`)*
+>![Aperçu du tableau de bord](docs/dashbord_preview.png)
 
 ## Objectif du projet
 
